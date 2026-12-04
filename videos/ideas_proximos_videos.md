@@ -5,7 +5,7 @@ Mismo formato: cielo nocturno con constelaciones, tu voz clonada y una versión 
 
 | Parte | Tema | Estado |
 |---|---|---|
-| 1 | No es un niño con fallas (qué es la neurodiversidad) | ✅ Publicado |
+| 1 | No es un niño con fallas (qué es la neurodiversidad) | ✅ Listo |
 | 2 | Aprender a leer su mapa (cómo observar y acompañar) | ✅ Listo |
 | 3 | Neurodivergencias sin etiquetas | 💡 Idea guardada |
 | 4 | El entorno también aprende | 💡 Idea guardada |
